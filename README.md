@@ -1,1 +1,2 @@
-This is a Collaborative project
+This is Student A's project
+
